@@ -1,0 +1,15 @@
+# API + rules engine (tested on Python 3.12-3.14)
+fastapi==0.143.3
+uvicorn[standard]==0.54.0
+SQLAlchemy==2.1.5
+pydantic==2.14.1
+pydantic-settings==2.16.0
+scikit-learn==1.9.1
+pandas==3.0.6
+numpy==2.5.4
+google-auth==2.62.0
+requests==2.34.2
+python-multipart==0.0.32
+psycopg[binary]==3.3.6
+pypdf==6.21.1
+av==19.0.1

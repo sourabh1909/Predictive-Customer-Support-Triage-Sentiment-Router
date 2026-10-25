@@ -1,0 +1,9 @@
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+eval/nlp_mistakes*.csv
+demo_accounts.local.json
+data/router_tuning.json
+models/

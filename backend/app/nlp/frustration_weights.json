@@ -1,0 +1,30 @@
+{
+  "rules": {
+    "threshold": 0.4,
+    "cv_f2": 1.0,
+    "intercept": -2.5279,
+    "coef": {
+      "neg": 0.7793,
+      "anger": 5.5806,
+      "style": 1.6123,
+      "churn": 3.5277
+    },
+    "train_size": 252,
+    "train_accuracy": 1.0
+  },
+  "hf": {
+    "threshold": 0.41,
+    "cv_f2": 1.0,
+    "intercept": -2.8853,
+    "coef": {
+      "neg_model": 0.5643,
+      "anger_model": 0.1554,
+      "neg_rules": 0.5019,
+      "anger_rules": 5.6197,
+      "style": 1.5864,
+      "churn": 3.4052
+    },
+    "train_size": 252,
+    "train_accuracy": 1.0
+  }
+}

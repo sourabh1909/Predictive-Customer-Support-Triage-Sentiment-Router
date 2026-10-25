@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+backend/.venv*/
+
+# Secrets / local state
+.env
+
+# Node
+node_modules/
+
+# Eval artefacts
+backend/eval/nlp_mistakes*.csv
+
+# Model caches
+.hf_cache/
+
+# Frontend build output (built by npm run build / Docker)
+frontend/dist/
+
+# Generated demo-account passwords (per install, never committed)
+backend/demo_accounts.local.json
+
+backend/data/router_tuning.json
+
+# Local backup zips
+_backups/
+
+# Local editor/agent settings
+.claude/
+
+# Downloaded model weights (integrity detector)
+backend/models/

@@ -1,0 +1,43 @@
+customer_id,minutes_ago,category,subject,body
+c7,205,data,Export question,The CSV export is not working since yesterday. Can you check?
+c12,190,feedback,Suggestion,Would be nice to be able to tag tickets by colour.
+c8,176,howto,Report emails,How do I schedule the weekly report to be emailed to my team?
+c6,262,billing,Invoice address,I need to update the GST number on our invoices before month end.
+c11,150,howto,Theme,Is there a way to switch the dashboard to dark mode?
+c4,142,plans,API limits,How many API calls per day are included in the Pro plan?
+c19,131,billing,Payment issue,"Mera payment fail ho gaya par paisa kat gaya, refund chahiye. Kal tak chahiye."
+c14,118,billing,Duplicate charge,I was charged twice this month. Please refund today.
+c3,104,bug,Reports crash,The app crashes every time I open the reports page. Our team is blocked.
+c20,96,account,Login,I can't log in. It keeps saying my credentials are invalid.
+c15,88,feedback,Unhappy,"This is the worst app, nothing works and nobody replies!!!"
+c5,75,feedback,Feature,It would be great if the app supported keyboard shortcuts.
+c13,64,billing,Invoices,Where can I download invoices? Thanks!
+c18,57,integrations,Renewal,"Honestly disappointed. The sync has been broken for a week and our renewal is next week."
+c16,49,billing,Payment fail,"Mera payment fail ho gaya, kal tak chahiye."
+c10,41,account,Security,Someone logged into my account from another country.
+c17,33,account,Data request,Please send a copy of all personal data you hold about our staff.
+c2,26,billing,Legal,Our lawyer has advised legal action if the SLA credits are not paid this week.
+c9,18,account,Password,How do I reset my password?
+c1,12,outage,Production dashboard down,Our production dashboard has been DOWN for an hour. We will cancel if this is not fixed ASAP!
+c14,7,billing,Still charged twice,"This is the third time I am writing about the duplicate charge. Nobody has replied."
+c13,3,bug,Charger,The charger you shipped started smoking under my desk.
+c4,2,performance,Slow dashboard,The dashboard is very slow today and reports keep timing out.
+c17,240,integrations,SSO broken,Our SAML single sign-on stopped working after your update. 400 staff cannot sign in and our clinics are blocked.
+c5,228,howto,Export to Excel,How can I export my project list to Excel?
+c3,215,performance,Slow uploads,Uploading images takes minutes since Monday. Can you look into it?
+c10,198,account,Two-factor login,How do I turn on two-factor login for my account?
+c8,185,integrations,Slack alerts,Slack notifications stopped arriving in our channel since this morning.
+c7,172,integrations,Slack webhook,"Our Slack webhooks stopped arriving since this morning, nothing posts to the channel."
+c13,166,integrations,Slack integration,The Slack integration is not posting messages to our channel anymore.
+c6,160,billing,Price increase,"Seriously? You raised the price again without telling us. If this is not fixed we are switching to a competitor."
+c12,148,feedback,Calendar view,"Please add a calendar view for tasks, it would be great."
+c11,136,plans,Plan comparison,What is the difference between the Pro and Enterprise plans?
+c2,122,data,Missing records,"About 2,000 customer records disappeared after last night's sync. We need them restored urgently, our month-end run is today."
+c19,110,bug,Blank screen,"App bilkul nahi chal raha, login ke baad blank screen aata hai. Jaldi fix karo please."
+c20,95,account,Change email,How do I change the email address on my account?
+c18,80,outage,Checkout down,Our checkout is down and customers cannot pay. We are losing sales every minute!!
+c15,70,account,Suspicious email,I got an email asking for my password that looks like it came from you. Is this phishing?
+c4,52,bug,API errors,Our API calls return 500 errors for about 10% of requests since the last release.
+c9,40,billing,Charged after cancelling,"Oh wonderful, charged again after I cancelled. Thanks a lot."
+c16,22,billing,Invoice download,Invoice kaise download karein? GST number bhi update karna hai.
+c1,5,data,Audit log export,Could you send the full audit log export for last quarter? Our auditors need it by Friday.
